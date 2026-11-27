@@ -1,7 +1,7 @@
 name: Build Iraq road tiles
 on:
-  schedule:
-    - cron: '0 3 * * 5'
+  # Weekly download on hold at the owner's request (2026-11-27).
+  # Previous schedule: '0 3 * * 5'. Do not dispatch until the owner requests resumption.
   workflow_dispatch:
     inputs:
       verify_determinism:
